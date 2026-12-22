@@ -4,6 +4,7 @@ import { addDays, formatDate } from "@/lib/format";
 import { PAID_TIERS, TIERS } from "@/lib/tiers";
 import { livePrices } from "@/lib/stripe-prices";
 import { marginAtPrice, TARGET_MARGIN } from "@/lib/pricing-model";
+import { hoursWaiting, isOverdue } from "@/lib/team-queue";
 import { confirmAccess, markPublished, retryFromHub } from "@/app/actions/hub";
 
 export const dynamic = "force-dynamic";
@@ -130,6 +131,8 @@ export default async function OwnersHub() {
                     </td>
                     <td className="small">
                       <span className={`badge ${i.status === "FAILED" ? "badge-bad" : "badge-warn"}`}>{i.status === "FAILED" ? "Failed" : "Needs team"}</span>
+                      {isOverdue(i.decidedAt ?? i.createdAt) && <span className="badge badge-bad" style={{ marginLeft: 4 }}>Overdue</span>}
+                      <div className="muted">Waiting {hoursWaiting(i.decidedAt ?? i.createdAt)}h</div>
                       <div className="muted" style={{ marginTop: 4 }}>{i.error}</div>
                     </td>
                     <td style={{ minWidth: 220 }}>

@@ -32,7 +32,7 @@ export default function OpengraphImage() {
         </div>
         <div style={{ display: "flex", marginTop: "auto", fontSize: 34, fontWeight: 800 }}>
           <span style={{ color: "#A8D932" }}>Elevated</span>
-          <span style={{ marginLeft: 12 }}>Digital Marketing</span>
+          <span style={{ marginLeft: 12 }}>Level Marketing</span>
         </div>
       </div>
     ),

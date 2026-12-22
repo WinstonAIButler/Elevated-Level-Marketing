@@ -2,20 +2,20 @@
 // llms.txt and the legal pages so they never drift apart.
 import { PAID_TIERS, TIERS } from "./tiers";
 
-export const SITE_NAME = "Elevated Digital Marketing";
+export const SITE_NAME = "Elevated Level Marketing";
 export const SITE_URL = (process.env.APP_URL || "https://elevatedlevel.app").replace(/\/$/, "");
 export const CONTACT_EMAIL = process.env.CONTACT_EMAIL || "support@elevatedlevel.app";
 
 export const SITE_DESCRIPTION =
-  "Elevated Digital Marketing helps small and mid-sized businesses get recommended by AI assistants and Google. A free check shows where you stand; then Elevated builds your plan, writes and publishes your content every week, and runs your ads, with your approval on everything.";
+  "Elevated Level Marketing helps small and mid-sized businesses get recommended by AI assistants and Google. A free check shows where you stand; then Elevated builds your plan, writes and publishes your content every week, and runs your ads, with your approval on everything.";
 
 export const SITE_TAGLINE = "Get recommended by AI and Google";
 
 /** Answer-first FAQ. Rendered on the home page and emitted as FAQPage structured data. */
 export const FAQ: { q: string; a: string }[] = [
   {
-    q: "What is Elevated Digital Marketing?",
-    a: "Elevated Digital Marketing is an AI-powered marketing service for small and mid-sized businesses. You answer a short questionnaire, and the platform scores your marketing, builds a 12-week marketing plan, writes ready-to-use campaigns and keeps drafting new content every week on autopilot.",
+    q: "What is Elevated Level Marketing?",
+    a: "Elevated Level Marketing is an AI-powered marketing service for small and mid-sized businesses. You answer a short questionnaire, and the platform scores your marketing, builds a 12-week marketing plan, writes ready-to-use campaigns and keeps drafting new content every week on autopilot.",
   },
   {
     q: "How much does it cost?",

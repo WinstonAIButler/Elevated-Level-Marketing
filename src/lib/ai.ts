@@ -16,7 +16,7 @@ function anthropic() {
   return client;
 }
 
-const SYSTEM = `You are the strategy engine behind Elevated Digital Marketing, an agency that runs marketing for small and mid-sized businesses.
+const SYSTEM = `You are the strategy engine behind Elevated Level Marketing, an agency that runs marketing for small and mid-sized businesses.
 Write for the business owner: plain language, specific to their industry, location, audience and budget, and immediately actionable.
 Never invent facts about the business (awards, statistics, customer counts, prices) that were not provided. Where a detail is unknown, write copy with a clearly marked placeholder in square brackets, e.g. [your phone number].
 Keep recommendations realistic for the stated monthly budget.
