@@ -1,4 +1,4 @@
-# Elevated Digital Marketing
+# Elevated Level Marketing
 
 A self-serve marketing platform: clients sign up, get an automated marketing assessment, receive a 12-week marketing plan that is tracked task by task, and generate complete campaigns (ads, social posts, emails, landing page copy) with Claude. A weekly autopilot job keeps executing the plan for each client.
 
@@ -62,7 +62,7 @@ The page is `public/jarvis.html` (served at `/jarvis` by a rewrite in `next.conf
 
 ## Logo files
 
-`public/brand/` holds the cleaned-up logo, rebuilt as vectors from the original artwork (green/gray arrow mark, ELEVATED / DIGITAL MARKETING wordmark set in Inter):
+`public/brand/` holds the cleaned-up logo, rebuilt as vectors from the original artwork (green/gray arrow mark, ELEVATED / LEVEL MARKETING wordmark set in Inter):
 
 - `logo.svg`, `logo.png`, `logo@4x.png`: full-color horizontal logo, transparent background
 - `logo-white.svg`, `logo-white.png`: for dark backgrounds

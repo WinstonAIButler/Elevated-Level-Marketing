@@ -3,6 +3,7 @@ import { aiEnabled } from "@/lib/ai";
 import { appConfigured, managedAdsConfigured, PROVIDERS } from "@/lib/channels";
 import { encryptionEnabled } from "@/lib/crypto";
 import { imagesEnabled } from "@/lib/images";
+import { alertsEnabled } from "@/lib/team-queue";
 
 export const dynamic = "force-dynamic";
 
@@ -32,6 +33,7 @@ export async function GET() {
     autopilot: process.env.CRON_SECRET ? "ok" : "missing CRON_SECRET",
     images: imagesEnabled() ? `on (${[process.env.OPENAI_API_KEY && "OpenAI", process.env.GOOGLE_AI_API_KEY && "Gemini"].filter(Boolean).join(" → ")})` : "off (add OPENAI_API_KEY or GOOGLE_AI_API_KEY)",
     tokenEncryption: encryptionEnabled() ? "ok" : "missing TOKEN_ENCRYPTION_KEY or CONNECTIONS_ENCRYPTION_KEY (needed to connect channels)",
+    teamAlerts: alertsEnabled() ? "email on" : "off (add RESEND_API_KEY)",
     channels: Object.fromEntries(PROVIDERS.map((p) => [p, appConfigured(p) ? "app configured" : "no developer app"])),
     managedAds: { META: managedAdsConfigured("META") ? "ok" : "off", GOOGLE_ADS: managedAdsConfigured("GOOGLE_ADS") ? "ok" : "off" },
   };

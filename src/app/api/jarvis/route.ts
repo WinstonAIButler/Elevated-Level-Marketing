@@ -15,7 +15,7 @@ const COMPANY: JarvisCompany = {
   "id": "elm",
   "name": "Elevated Level Marketing",
   "repo": "WinstonAIButler/elevated-level-marketing",
-  "context": "Elevated Level Marketing (Elevated Digital Marketing) is a self-serve marketing platform for small-business owners: an automated marketing assessment, a 12-week marketing plan tracked task by task, AI-generated campaigns (ads, social, email, landing pages) and a weekly autopilot. Free trial, then Starter $149, Growth $399 and Elite $899 per month via Stripe."
+  "context": "Elevated Level Marketing is a self-serve marketing platform for small-business owners: an automated marketing assessment, a 12-week marketing plan tracked task by task, AI-generated campaigns (ads, social, email, landing pages) and a weekly autopilot. Free trial, then Starter $149, Growth $399 and Elite $899 per month via Stripe."
 };
 
 async function respond(request: Request) {

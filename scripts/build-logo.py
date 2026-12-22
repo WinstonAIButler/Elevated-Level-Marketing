@@ -1,8 +1,8 @@
-"""Generate the Elevated Digital Marketing logo set as clean vector SVGs.
+"""Generate the Elevated Level Marketing logo set as clean vector SVGs.
 
 Recreates the original artwork: a split circle (green crescent on the left, a
 gray right half whose two bars leave a right-pointing arrow in the negative
-space) next to a chunky ELEVATED / DIGITAL MARKETING wordmark, all with the
+space) next to a chunky ELEVATED / LEVEL MARKETING wordmark, all with the
 original's raised 3D look (extruded down and to the left).
 
 Text is converted to outlines (Rubik, SIL OFL, in scripts/fonts/) so the SVGs
@@ -81,7 +81,7 @@ def raised(d, gid, colors, depth=DEPTH, flat=False, outline=0.0):
     )
 
 
-def svg(width, height, body, defs="", title="Elevated Digital Marketing"):
+def svg(width, height, body, defs="", title="Elevated Level Marketing"):
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 0 {width + 8:.0f} {height:.0f}" '
         f'width="{width + 8:.0f}" height="{height:.0f}" role="img" aria-label="{title}">'
@@ -94,9 +94,9 @@ def main():
 
     title_d, title_w = text_path(TITLE_FONT, "ELEVATED", 78, 250, 140, tracking=3)
     sub_size = 38
-    _, raw_w = text_path(SUB_FONT, "DIGITAL MARKETING", sub_size, 0, 0)
-    tracking = (title_w - raw_w) / (len("DIGITAL MARKETING") - 1)
-    sub_d, _ = text_path(SUB_FONT, "DIGITAL MARKETING", sub_size, 252, 196, tracking=tracking)
+    _, raw_w = text_path(SUB_FONT, "LEVEL MARKETING", sub_size, 0, 0)
+    tracking = (title_w - raw_w) / (len("LEVEL MARKETING") - 1)
+    sub_d, _ = text_path(SUB_FONT, "LEVEL MARKETING", sub_size, 252, 196, tracking=tracking)
     width = 250 + title_w + 12
     height = 240
 
